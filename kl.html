@@ -244,6 +244,24 @@ section[id] { scroll-margin-top: 48px; }
 .copy-status { display: block; min-height: 1.5em; margin-top: 12px; font-size: 14px; color: var(--muted-dark); }
 .foot { background: var(--paper); padding: 20px 22px 26px; font-size: 12px; color: var(--muted); }
 
+/* WhatsApp */
+.btn-wa { display: inline-flex; align-items: center; gap: 8px; background: #25d366; color: #06321a; font-weight: 500; }
+.btn-wa:hover { background: #1fbe5a; text-decoration: none; }
+.btn-wa svg { width: 19px; height: 19px; flex: none; }
+.wa-float {
+  position: fixed; z-index: 60; right: 20px; bottom: max(20px, env(safe-area-inset-bottom));
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 980px;
+  background: #25d366; color: #06321a; font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .28);
+}
+.wa-float:hover { background: #1fbe5a; text-decoration: none; }
+.wa-float svg { width: 20px; height: 20px; flex: none; }
+@media (max-width: 760px) {
+  .wa-float { right: 16px; padding: 15px; }
+  .wa-float span { display: none; }
+  .wa-float svg { width: 24px; height: 24px; }
+}
+
 /* Motion (only when JS has enabled it and the viewer allows motion) */
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
 @keyframes surface { from { opacity: 0; transform: translateY(40px) scale(.97); } to { opacity: 1; transform: none; } }
@@ -331,6 +349,7 @@ html.anim .approach.pinned .card { height: min(460px, 56vh); }
       <p class="hero-lede">I'm an IT program manager with PMP and CSM certifications, running programs for clients from the US West Coast to Japan. Now looking for program and project manager roles in Kuala Lumpur.</p>
       <div class="hero-cta">
         <a class="btn" href="mailto:ankurnyd@gmail.com">Email me</a>
+        <a class="btn btn-wa" href="https://wa.me/918900530405?text=Hi%20Ankur%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20an%20opportunity." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3C6.98 3 3 6.69 3 11.25c0 2.43 1.13 4.6 2.93 6.11L5 21l3.86-1.86c.98.3 2.04.46 3.14.46 5.02 0 9-3.69 9-8.25S17.02 3 12 3Zm-3.5 9.5a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm3.5 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm3.5 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg>Chat on WhatsApp</a>
         <a class="link-bright chev" href="#work">See my work</a>
       </div>
       <p class="hero-meta"><span>Based in Gurugram, India</span><span>Open to relocating to Kuala Lumpur</span><span>Notice period: 15 days</span></p>
@@ -564,6 +583,7 @@ html.anim .approach.pinned .card { height: min(460px, 56vh); }
     <p data-reveal style="--d:1">Email is the quickest way to reach me. I'm open to relocating to Kuala Lumpur, and my notice period is 15 days.</p>
     <a class="email-big" href="mailto:ankurnyd@gmail.com" data-reveal style="--d:2">ankurnyd@gmail.com</a>
     <div class="contact-actions" data-reveal style="--d:3">
+      <a class="btn btn-wa" href="https://wa.me/918900530405?text=Hi%20Ankur%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20an%20opportunity." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3C6.98 3 3 6.69 3 11.25c0 2.43 1.13 4.6 2.93 6.11L5 21l3.86-1.86c.98.3 2.04.46 3.14.46 5.02 0 9-3.69 9-8.25S17.02 3 12 3Zm-3.5 9.5a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm3.5 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm3.5 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg>Chat on WhatsApp</a>
       <button class="btn btn-outline" type="button" id="copy-email">Copy email address</button>
       <a class="link-bright chev" href="https://www.linkedin.com/in/ankurnyd">LinkedIn</a>
       <a class="link-bright chev" href="https://github.com/ankurnyd">GitHub</a>
@@ -571,6 +591,8 @@ html.anim .approach.pinned .card { height: min(460px, 56vh); }
     <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
   </section>
 </main>
+
+<a class="wa-float" href="https://wa.me/918900530405?text=Hi%20Ankur%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20an%20opportunity." target="_blank" rel="noopener" aria-label="Chat with Ankur on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3C6.98 3 3 6.69 3 11.25c0 2.43 1.13 4.6 2.93 6.11L5 21l3.86-1.86c.98.3 2.04.46 3.14.46 5.02 0 9-3.69 9-8.25S17.02 3 12 3Zm-3.5 9.5a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm3.5 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm3.5 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg><span>WhatsApp</span></a>
 
 <footer class="foot"><div class="inner">Ankur Sharma, Gurugram, India. Updated November 2026.</div></footer>
 
